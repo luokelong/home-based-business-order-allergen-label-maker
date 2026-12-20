@@ -1,0 +1,8 @@
+{
+  "name": "Home-Based Business Order & Allergen Label Maker",
+  "description": "Customize label grids, orders, FDA allergens & cottage notices",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
